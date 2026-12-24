@@ -1,0 +1,7 @@
+.git-backup/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
